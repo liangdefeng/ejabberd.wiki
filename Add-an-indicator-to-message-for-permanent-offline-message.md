@@ -20,6 +20,10 @@ According to XEP-0022(https://xmpp.org/extensions/xep-0022.html), x event only s
   </x>
 ```
 
-When server receives a message with persist x event, and the message becomes offline message. Server will store it in a table.
+When server receives a message with persist x event, and the message becomes offline message. Server will store it in a separate table.
+
+
+
+
 
 
